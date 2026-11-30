@@ -46,11 +46,11 @@ Se ejecutaron las Celdas 4 (learning_rate=5e-3) y 5 (max_length=256, epochs=4), 
 
 **Tabla comparativa real de los 3 experimentos:**
 
-| Experimento | learning_rate | max_length | epochs | Tiempo (s) | VRAM máx. (MB) | Val. Loss final | Accuracy final |
-|---|---|---|---|---|---|---|---|
-| Base | 2e-5 | 128 | 2 | 9.42 | 2128.2 | 0.4679 | 86.33% |
-| Exp. 1 (LR extremo) | 5e-3 | 128 | 2 | 8.82 | 2131.3 | 1.3862 | 24.67% |
-| Exp. 2 (secuencia larga + más épocas) | 2e-5 | 256 | 4 | 25.82 | 2522.9 | 0.4418 | 87.33% |
+| Experimento | learning_rate | max_length | epochs | Training Loss final | Val. Loss final | Accuracy | Tiempo (s) | VRAM máx. (MB) |
+|---|---|---|---|---|---|---|---|---|
+| Base | 2e-5 | 128 | 2 | 0.3853 | 0.4679 | 86.33% | 9.42 | 2128.2 |
+| Exp. 1 (LR extremo) | 5e-3 | 128 | 2 | 1.3863 | 1.3862 | 24.67% | 8.82 | 2131.3 |
+| Exp. 2 (secuencia larga + más épocas) | 2e-5 | 256 | 4 | 0.2074 | 0.4418 | 87.33% | 25.82 | 2522.9 |
 
 ---
 
