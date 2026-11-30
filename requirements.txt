@@ -1,0 +1,13 @@
+# Nota: torch y torchvision se instalaron con soporte CUDA 12.4 (GPU local RTX 3060 Ti):
+#   pip install torch==2.6.0 torchvision==0.21.0 --index-url https://download.pytorch.org/whl/cu124
+# El resto de librerias se instala normal desde PyPI:
+transformers
+datasets
+evaluate
+accelerate
+timm
+pillow
+requests
+ipykernel
+numpy
+scikit-learn

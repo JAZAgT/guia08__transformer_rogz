@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.pyc
+.vscode/
+resultados_base/
+resultados_exp1/
+resultados_exp2/
+.ipynb_checkpoints/
